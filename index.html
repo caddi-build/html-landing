@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Acme — built with Caddi</title>
+    <meta name="description" content="A plain-HTML landing shipped with Caddi." />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <meta name="theme-color" content="#1d4ed8" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Acme — built with Caddi" />
+    <meta property="og:description" content="A plain-HTML landing shipped with Caddi." />
+
+    <link rel="stylesheet" href="styles.css" />
+
+    <!--
+      Caddi Pinpoints — uncomment for staging/dev deploys.
+      Replace PROJECT_ID and WORKSPACE_SLUG with the values Caddi prints
+      after `caddi init`. There are no build-time env vars at this layer,
+      so the ids are intentionally inline.
+
+      <script
+        src="https://caddi.build/embed/pinpoints.js"
+        data-project="PROJECT_ID"
+        data-workspace="WORKSPACE_SLUG"
+        defer
+      ></script>
+    -->
+  </head>
+  <body>
+    <main class="container">
+      <section class="hero">
+        <p class="eyebrow">Built with Caddi</p>
+        <h1>Acme — your one-line tagline goes here</h1>
+        <p class="lede">
+          Tell visitors what you do in plain English. Replace this paragraph with the most specific
+          possible promise — what they get, by when, for what price.
+        </p>
+        <a href="#contact" class="cta">Get in touch &rarr;</a>
+      </section>
+
+      <section id="features" class="features">
+        <h2>What we do</h2>
+        <div class="feature-grid">
+          <article class="feature">
+            <h3>Fast</h3>
+            <p>One HTML file, one CSS file. Loads in a single round trip.</p>
+          </article>
+          <article class="feature">
+            <h3>Editable</h3>
+            <p>No framework, no build. Anyone who can read HTML can change it.</p>
+          </article>
+          <article class="feature">
+            <h3>Observed</h3>
+            <p>Pinpoints widget catches stakeholder feedback in staging.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="contact">
+        <h2>Contact</h2>
+        <p>Drop us a note. We reply within a business day.</p>
+        <form
+          class="contact-form"
+          method="POST"
+          action="https://caddi.build/api/f/contact"
+          novalidate
+          data-caddi-form
+        >
+          <label class="visually-hidden" for="name">Your name</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Your name"
+            required
+            autocomplete="name"
+          />
+          <label class="visually-hidden" for="email">Email</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Email"
+            required
+            autocomplete="email"
+          />
+          <label class="visually-hidden" for="message">Message</label>
+          <textarea
+            id="message"
+            name="message"
+            placeholder="What can we help with?"
+            rows="5"
+            required
+          ></textarea>
+          <!-- Honeypot: real users never fill this. -->
+          <input
+            type="text"
+            name="__caddi_honeypot"
+            tabindex="-1"
+            autocomplete="off"
+            class="visually-hidden"
+            aria-hidden="true"
+          />
+          <button type="submit">Send</button>
+          <p class="contact-form__status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <footer class="footer">
+        <p>&copy; <span id="year"></span> Acme. Powered by Caddi.</p>
+      </footer>
+    </main>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>

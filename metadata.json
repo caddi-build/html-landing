@@ -1,0 +1,10 @@
+{
+  "slug": "html-landing",
+  "name": "HTML Landing",
+  "description": "Plain HTML5 + CSS + vanilla JS landing — no build step.",
+  "framework": "html",
+  "tags": ["html", "static", "no-build", "landing"],
+  "features": ["semantic-html", "responsive", "contact-form", "pinpoints"],
+  "previewUrl": "https://placeholder.caddi.build/templates/html-landing.png",
+  "githubRepo": "caddi-build/html-landing"
+}
